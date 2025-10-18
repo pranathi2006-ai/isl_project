@@ -1,0 +1,11 @@
+# Virtual Environment
+venv/
+*.pyc
+
+# Deep Learning/Simulation Outputs
+*.pth   # PyTorch Model Files (Final Output)
+*.h5    # Keras Model Files (Final Output)
+__pycache__/
+
+# Windows System Files
+Thumbs.db
