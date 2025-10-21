@@ -1,6 +1,6 @@
 <?xml version="1.0"?>
 <!--
-  simple_humanoid.urdf
+  humanoid.urdf
   A compact, pre-defined humanoid URDF suitable for simulation and testing.
   - Root: base_link
   - Chain: base -> pelvis -> torso -> neck -> head
@@ -10,7 +10,7 @@
   Joint types: fixed for non-actuated connections, continuous or revolute for actuated joints.
   Use in ROS/Gazebo or other URDF-compatible simulators. Tweak masses, inertias and collision geometry as needed.
 -->
-<robot name="simple_humanoid">
+<robot name="humanoid">
 
   <!-- Materials (visual only) -->
   <material name="skin">
